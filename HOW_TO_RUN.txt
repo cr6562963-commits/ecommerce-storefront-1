@@ -1,0 +1,12 @@
+HOW TO RUN (Windows)
+1. Right-click the zip > Extract All. Do not run it from inside the zip.
+2. Install Node.js (the current LTS version) from https://nodejs.org if you don't have it.
+3. Open the ecommerce-storefront folder and double-click START.bat.
+4. The site opens in your browser. Keep the black window open while using it.
+
+Or in a terminal inside the folder:
+  npm install
+  npm run dev
+
+Do NOT double-click index.html. A React (Vite) project stays blank that way.
+An internet connection is needed for the products.
